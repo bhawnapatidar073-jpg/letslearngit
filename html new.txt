@@ -1,0 +1,29 @@
+<|doctype html>
+<html>
+<head> <title> bhawna patidar</title> 
+ </head>
+<body>
+
+
+
+
+<h1> marks sheet </h1>
+<tables> border 1
+<tr>
+<th> english </th>  
+<th> maths </th>
+<th> hindi </th>
+    </tr>
+<th> english </th>  
+<th> maths </th>
+<th> hindi </th
+
+
+
+
+</table>
+
+
+
+
+</body>
